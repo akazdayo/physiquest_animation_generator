@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^0.0.46",
-    "ai": "^3.3.7",
+    "ai": "^3.4.33",
     "langchain": "^0.2.16",
     "next": "14.2.5",
     "react": "^18",
